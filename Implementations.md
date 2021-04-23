@@ -15,6 +15,33 @@
 - Roles: server
 - Public server: N/A
 
+
+## [OpenSSL fork](https://github.com/sftcd/openssl)
+
+- Language: C, some ancient
+- Version: draft-10
+- Roles: client, server, library
+- Clients
+   - OpenSSL ``s_client`` - "built-in" openssl test client
+   - [curl](https://github.com/niallor/curl/)
+- Public servers - all deployed on different ports of 
+[defo.ie](https://defo.ie),
+   none with a particular claim to stability:-)
+   - OpenSSL ``s_server``
+     - [deployment](https://draft-10.esni.defo.ie:8410/stats)
+     - code, "built-in", as above
+     - HOWTO embedded in 
+[README](https://github.com/sftcd/openssl/tree/master/esnistuff)
+   - [lighttpd](https://github.com/sftcd/openssl/blob/master/esnistuff/lighttpd.md)
+     - [deployment](https://draft-10.esni.defo.ie:9410/)
+     - [code](https://github.com/gstrauss/lighttpd1.4/tree/ECH-experimental)
+   - [nginx](https://github.com/sftcd/openssl/blob/master/esnistuff/nginx.md)
+     - [deployment](https://draft-10.esni.defo.ie:10410/)
+     - [code](https://github.com/sftcd/nginx)
+   - [apache2](https://github.com/sftcd/openssl/blob/master/esnistuff/apache2.md)
+     - deployment: TBD
+     - [code](https://github.com/sftcd/httpd)
+
 # Old implementation pointers
 
 - https://github.com/cloudflare/go/pull/30
