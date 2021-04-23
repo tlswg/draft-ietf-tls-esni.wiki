@@ -27,11 +27,9 @@
 - Public servers - all deployed on different ports of 
 [defo.ie](https://defo.ie),
    none with a particular claim to stability:-)
-   - OpenSSL ``s_server``
+   - [OpenSSL ``s_server``](https://github.com/sftcd/openssl/tree/master/esnistuff)
      - [deployment](https://draft-10.esni.defo.ie:8410/stats)
      - code, "built-in", as above
-     - HOWTO embedded in 
-[README](https://github.com/sftcd/openssl/tree/master/esnistuff)
    - [lighttpd](https://github.com/sftcd/openssl/blob/master/esnistuff/lighttpd.md)
      - [deployment](https://draft-10.esni.defo.ie:9410/)
      - [code](https://github.com/gstrauss/lighttpd1.4/tree/ECH-experimental)
