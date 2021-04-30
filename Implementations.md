@@ -6,7 +6,7 @@
 - Version: draft-10
 - Roles: client, server, library
 - Public server:
-  - [crypto.cloudflare.com](https://crypto.cloudflare.com/cdn-cgi/trace): This returns a field series of key-value pairs, one of them being "sni={plaintext|off|encrypted}". The value for this field is "encrypted" if ECH was used, and "plaintext" or "off" otherwise. 
+  - [crypto.cloudflare.com/cdn-cgi/trace](https://crypto.cloudflare.com/cdn-cgi/trace): This returns a field series of key-value pairs, one of them being "sni={plaintext|off|encrypted}". The value for this field is "encrypted" if ECH was used, and "plaintext" or "off" otherwise. 
 
 ## [BoringSSL](https://boringssl.googlesource.com/boringssl/)
 
