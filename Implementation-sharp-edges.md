@@ -1,0 +1,3 @@
+- DNS dependency and plumbing can be non-trivial (who parses ECHConfig?)
+- ECHConfig.public_name IP address parsing is non-trivial (WHATWG? Something else?)
+- ECH HRR challenges ossified TLS server APIs (changing only one message in a handshake)
