@@ -38,7 +38,7 @@
    none with a particular claim to stability:-) 
    - [OpenSSL ``s_server``](https://github.com/sftcd/openssl/blob/ECH-draft-13a/esnistuff/)
      - [deployment](https://draft-10.esni.defo.ie:8413/stats) 
-     - [deployment that forces HRR](https://draft-10.esni.defo.ie:8414/stats) 
+     - [deployment that forces HRR by only supporting p384](https://draft-10.esni.defo.ie:8414/stats) 
      - [code](https://github.com/sftcd/openssl/blob/ECH-draft-13a/)
    - [lighttpd](https://github.com/sftcd/openssl/blob/ECH-draft-13a/esnistuff/lighttpd.md) 
      - [deployment](https://draft-10.esni.defo.ie:9413/) 
