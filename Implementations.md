@@ -15,32 +15,43 @@
 - Roles: server 
 - Public server: N/A 
 
+## [Conscrypt client using boringssl](https://gitlab.com/eighthave/conscrypt)
+
+- Language: Java, C/C++ (JNI "glue")
+- Version: draft-13
+- Roles: client
+- Public server: N/A 
+- This is a [defo.ie](https://defo.ie/) project production, as is the OpenSSL fork below.
 
 ## [OpenSSL fork](https://github.com/sftcd/openssl) 
 
 - Language: C, some ancient 
-- Version: draft-10 
+- Version: draft-13 (draft-10 still supported in this branch)
 - Roles: client, server, library 
 - Clients 
    - OpenSSL ``s_client`` - "built-in" openssl test client 
-   - [curl](https://github.com/niallor/curl/) 
+   - curl: 
+      - [code](https://github.com/niallor/curl/tree/draft-13a)
+      - [HOWTO](https://github.com/sftcd/openssl/blob/ECH-draft-13a/esnistuff/building-curl-openssl-with-ech.md)
 - Public servers - all deployed on different ports of 
 [defo.ie](https://defo.ie), 
    none with a particular claim to stability:-) 
-   - [OpenSSL ``s_server``](https://github.com/sftcd/openssl/blob/ECH_UPFRONT_DEC/esnistuff/)
-     - [deployment](https://draft-10.esni.defo.ie:8410/stats) 
+   - [OpenSSL ``s_server``](https://github.com/sftcd/openssl/blob/ECH-draft-13a/esnistuff/)
+     - [deployment](https://draft-10.esni.defo.ie:8413/stats) 
+     - [deployment that forces HRR](https://draft-10.esni.defo.ie:8414/stats) 
      - code, "built-in", as above 
-   - [lighttpd](https://github.com/sftcd/openssl/blob/ECH_UPFRONT_DEC/esnistuff/lighttpd.md) 
-     - [deployment](https://draft-10.esni.defo.ie:9410/) 
+   - [lighttpd](https://github.com/sftcd/openssl/blob/ECH-draft-13a/esnistuff/lighttpd.md) 
+     - [deployment](https://draft-10.esni.defo.ie:9413/) 
      - [code](https://github.com/gstrauss/lighttpd1.4/tree/ECH-experimental) 
-   - [nginx](https://github.com/sftcd/openssl/blob/ECH_UPFRONT_DEC/esnistuff/nginx.md) 
-     - [deployment](https://draft-10.esni.defo.ie:10410/) 
+   - [nginx](https://github.com/sftcd/openssl/blob/ECH-draft-13a/esnistuff/nginx.md) 
+     - [deployment](https://draft-10.esni.defo.ie:10413/) 
      - [code](https://github.com/sftcd/nginx) 
-   - [apache2](https://github.com/sftcd/openssl/blob/ECH_UPFRONT_DEC/esnistuff/apache2.md) 
-     - [deployment](https://draft-10.esni.defo.ie:11410) 
+   - [apache2](https://github.com/sftcd/openssl/blob/ECH-draft-13a/esnistuff/apache2.md) 
+     - [deployment](https://draft-10.esni.defo.ie:11413) 
      - [code](https://github.com/sftcd/httpd) 
-   - [haproxy](https://github.com/sftcd/openssl/blob/ECH_UPFRONT_DEC/esnistuff/haproxy.md) 
-     - deployment: TBD 
+   - [haproxy](https://github.com/sftcd/openssl/blob/ECH-draft-13a/esnistuff/haproxy.md) 
+     - [shared-mode deployment](https://draft-13.esni.defo.ie:12413/)
+     - [split-mode deployment](https://draft-13.esni.defo.ie:12414/)
      - [code](https://github.com/sftcd/haproxy/tree/ECH-experimental) 
 
 # Old implementation pointers 
