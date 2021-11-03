@@ -39,7 +39,7 @@
    - [OpenSSL ``s_server``](https://github.com/sftcd/openssl/blob/ECH-draft-13a/esnistuff/)
      - [deployment](https://draft-10.esni.defo.ie:8413/stats) 
      - [deployment that forces HRR](https://draft-10.esni.defo.ie:8414/stats) 
-     - code, "built-in", as above 
+     - [code](https://github.com/sftcd/openssl/blob/ECH-draft-13a/)
    - [lighttpd](https://github.com/sftcd/openssl/blob/ECH-draft-13a/esnistuff/lighttpd.md) 
      - [deployment](https://draft-10.esni.defo.ie:9413/) 
      - [code](https://github.com/gstrauss/lighttpd1.4/tree/ECH-experimental) 
