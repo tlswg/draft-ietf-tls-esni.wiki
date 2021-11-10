@@ -11,8 +11,8 @@
 ## [BoringSSL](https://boringssl.googlesource.com/boringssl/) 
 
 - Language: C/C++ 
-- Version: draft-09 
-- Roles: server 
+- Version: draft-13 
+- Roles: client, server 
 - Public server: N/A 
 
 ## [Conscrypt client using boringssl](https://gitlab.com/eighthave/conscrypt)
