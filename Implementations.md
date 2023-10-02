@@ -23,33 +23,39 @@
 - Public server: N/A 
 - This is a [defo.ie](https://defo.ie/) project production, as is the OpenSSL fork below.
 
+## cURL
+
+- Language: C, some ancient 
+- Version: draft-13
+- Roles: client, library
+- This curl fork can now be built with OpenSSL, boringssl or wolfSSL
+  - [code](https://github.com/sftcd/curl/tree/ECH-experimental)
+  - [HOWTO](https://github.com/sftcd/curl/blob/ECH-experimental/docs/ECH.md)
+
 ## [OpenSSL fork](https://github.com/sftcd/openssl) 
 
 - Language: C, some ancient 
-- Version: draft-13 (draft-10 still supported in this branch)
+- Version: draft-13
 - Roles: client, server, library 
 - Clients 
    - OpenSSL ``s_client`` - "built-in" openssl test client 
-   - curl: 
-      - [code](https://github.com/niallor/curl/tree/draft-13a)
-      - [HOWTO](https://github.com/sftcd/openssl/blob/ECH-draft-13a/esnistuff/building-curl-openssl-with-ech.md)
 - Public servers - all deployed on different ports of 
 [defo.ie](https://defo.ie), 
    none with a particular claim to stability:-) 
-   - [OpenSSL ``s_server``](https://github.com/sftcd/openssl/blob/ECH-draft-13a/esnistuff/)
+   - [OpenSSL ``s_server``](https://github.com/sftcd/openssl/blob/ECH-draft-13c/esnistuff/)
      - [deployment](https://draft-10.esni.defo.ie:8413/stats) 
      - [deployment that forces HRR by only supporting p384](https://draft-10.esni.defo.ie:8414/stats) 
-     - [code](https://github.com/sftcd/openssl/blob/ECH-draft-13a/)
-   - [lighttpd](https://github.com/sftcd/openssl/blob/ECH-draft-13a/esnistuff/lighttpd.md) 
+     - [code](https://github.com/sftcd/openssl/blob/ECH-draft-13c/)
+   - [lighttpd](https://github.com/sftcd/openssl/blob/ECH-draft-13c/esnistuff/lighttpd.md) 
      - [deployment](https://draft-10.esni.defo.ie:9413/) 
      - [code](https://github.com/gstrauss/lighttpd1.4/tree/ECH-experimental) 
-   - [nginx](https://github.com/sftcd/openssl/blob/ECH-draft-13a/esnistuff/nginx.md) 
+   - [nginx](https://github.com/sftcd/openssl/blob/ECH-draft-13c/esnistuff/nginx.md) 
      - [deployment](https://draft-10.esni.defo.ie:10413/) 
      - [code](https://github.com/sftcd/nginx) 
-   - [apache2](https://github.com/sftcd/openssl/blob/ECH-draft-13a/esnistuff/apache2.md) 
+   - [apache2](https://github.com/sftcd/openssl/blob/ECH-draft-13c/esnistuff/apache2.md) 
      - [deployment](https://draft-10.esni.defo.ie:11413) 
      - [code](https://github.com/sftcd/httpd) 
-   - [haproxy](https://github.com/sftcd/openssl/blob/ECH-draft-13a/esnistuff/haproxy.md) 
+   - [haproxy](https://github.com/sftcd/openssl/blob/ECH-draft-13c/esnistuff/haproxy.md) 
      - [shared-mode deployment](https://draft-13.esni.defo.ie:12413/)
      - [split-mode deployment](https://draft-13.esni.defo.ie:12414/)
      - [code](https://github.com/sftcd/haproxy/tree/ECH-experimental) 
